@@ -1,0 +1,22 @@
+
+Serialization And Deserialization:-
+     In backend engineering, serialization and deserialization are basically the process of converting data between an in-memory object and a format that can be stored or transmitted.
+
+    Client(Browser)<===>  Server 
+    client communicate with server using HTTP,websocket,Grpc
+
+OSI Model:- 
+Serialization:- 
+      serialization standard:- Common standard that is that both client and server both agree to send and recive data 
+        
+###Serialization and Deserialization means the converting a data from and to a common format so that it becomes domain ignostic,language ignostic. 
+
+Types of serialization standards:- 
+    i)JSON:- 
+    ii)Yaml
+    iii)XML
+    iv)Binary    
+
+Process         	 Direction	         Example
+Serialization   	Object → JSON	Python object → JSON
+Deserialization	   JSON → Object	JSON → Python object

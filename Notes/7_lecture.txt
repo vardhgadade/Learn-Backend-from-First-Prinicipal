@@ -1,0 +1,9 @@
+-----------------------Authentication and Authorization 
+
+Authentication:- (answer to the question Who are you )
+               A mechanism assign an identity to a subject 
+
+Authorization:- (what can you do)
+              a mechanism add permission to an existing subject who have already present identity
+              
+

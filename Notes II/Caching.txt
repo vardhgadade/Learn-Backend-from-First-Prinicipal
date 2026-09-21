@@ -1,0 +1,94 @@
+WHat is Cache:-
+    Caching is atechnique of storing the frequently accessed data at a temprory location for quicker access in the future. This can signficantly improves the performance of an application.
+    by reducing the time required for connecting with the data source frequently.
+              OR 
+    
+    Caching is storing frequently needed aata in a faster location nso that we dont hgave to perfrom the expensive operation again 
+
+
+Cache HItt and cache Miss:-
+i)Cache Hitt"-
+        the rquested data already exists in the cache 
+    
+ii)Cache Miss:-
+      The requested data isnt in the cache
+
+
+
+Re
+
+Type of Caching:-
+
+i)In Memory Caching:-
+          This stores data in the application server memory 
+
+ii)Persistent in-process:-
+       Youre cache outside of process memory.It might be in a file or in a  database
+
+iii)Distributes Cache:-
+      This stores data on an external service that multiple application servers can share
+    
+iv)Page cache:-
+            Cache output of the complete Page
+
+v)partial Page Cache:- 
+           Similar to page caching,except that it provides a mechanism to cache only portions of pages 
+
+vi)Data caching:-
+              Stores frquently used objects as data 
+
+
+Server side caching:-
+
+   i)Object caching:-
+                   This stores data in objects in cache
+    
+   ii)CDN caching:-
+       This stores pages in multiple cache server(this can )
+
+
+Client Side caching:-
+
+
+
+
+
+Cache Invalidation:- 
+
+There are three common Invalidation strategies 
+TTL:- 
+     simply allow to cache expire in x Time period(like make Invalidation of data after eveery 5 minutes)
+
+Explicit Invalidation:-
+    This will make youre data invalid when something changes(like make the old data invalid when you update something ex:name of the user)
+
+Update Cache:-
+  WHen you change something or update something at that time update youre cached data 
+
+
+
+Types of caching:-
+i)Database Caching:- 
+                    a database does have internal caching,but it is usually not simply "store the last query result in a hash table and return it".
+
+
+ii)Memory-Caching:-
+         Memory caching means storing frequently needed data in RAM instead of repeatedly retriving it from slow storage systtem.
+         RAM is designed for fast random access,while persist storage is slower but ramains data 
+
+iii)Web caching:-
+         Web caching means temprorarily storing web resources so thet can be reused instead or downloading or generating them again 
+
+        A)Web client caching:- 
+                This caching method is on the client-side.
+                the cache is stored on the users device usually by the brpwser 
+
+                Browser caching is controlled by HTTP headers 
+       
+       B)Web server caching:-
+
+           Web server caching means storing data on the server so that the server can reuse it instead of doing the same expensive work again 
+
+
+iv)CDN Caching:- (content delivery network)
+      server-side caching usually helps your application avoid work.CDN caching helps users get content from a server geographically close to them,without contacting 

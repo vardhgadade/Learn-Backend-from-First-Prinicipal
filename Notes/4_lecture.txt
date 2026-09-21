@@ -1,0 +1,87 @@
+HTTP Protocol are the heart of the Backend :-
+There are two major factor affecting the HTTP Protocol
+i)stateless
+3)client-server model
+
+i)stateless:-
+  it mean it has no memory of past interactions
+  self contain requests 
+  example:- for requesting server client should provide cookies everytime
+  why This?Simplicity,Scalable,
+#HTTP is a stateless protcol for managing state devs manages cookies,tokens 
+
+
+ii)Client-server-Model:-
+Communication is always initilize by the client
+HTTP and HTTPs are interchangable (coz they have same architecture)
+#For Communication between the client and server HTTP uses TCP standard 
+
+
+OSI Model:-
+Application=>Presentation=>Session=>Transport=>network=>Data Link=> Physical Layer 
+
+
+How the HTTP message look like=> 
+
+WHat is HTTP Headers.
+WHy do we need Headers=> It is used to pass more data/metadata about the request 
+
+Types Of Headers=>
+i)Request Headers:-(It is helps to server client its envirnoment,its preference and its capability  )
+   I)User-Agent=>it is used to identify what type of client is that (Postman,browser,curl..)
+   II)Auuthorizatioj:-It is used to identify the user using its token 
+   iii)Cookies=>
+   IV)Accept=>Provides information about what kind of reponse we except 
+
+ii)General Headers=>(it have some metadata about the request )
+  I)Date 
+  II)Cache-Control
+  III)Connection
+
+iii)Representation Headers=>(It primarly deal with the Representation of the request being transmitted weather it body/Responses ensures how the client and server should communicate  )
+   I)Content Type => Media Type of the reponse weather it could be JSON OR HTML
+   II)Content-Length=> describe the length of the response in the length(bytes)
+   III)Content-Encoding=>Content-Encoding tells you whether the response body has been compressed/encoded and, if so, which technique was used.(gzip,br,deflate,identify)
+   IV)ETag=>It is unique identifier it is mostly used for caching
+
+iv)Security Headers=>(it is used to enhance the security of the request or response  )
+   I)Strict-Transport-security(HSTS)=>ensures that the client is communicating with the server using the HTTPs
+   II)Content-Securityp-Policy(CSP)=>restricts the sources ("Which sources am I allowed to load content from?")
+   III)X-Frame-Options=>Prevents the webpage from the clickjacking attacks (that mean someone cant keep youre web url into their Iframe)
+   Iv)set-cookie=>secures cookies by making the inaccessable to JS Over HTTPs 
+
+
+#Extensibility=>
+   i)HTTPS haeaders are the more extensible coz we can modify the headers or added easily wothout altering the underlying the protocol we just need to update headers
+   HTTP was designed so that it can be expanded with new headers.methods.status codes and feature without chnging the basic protocol itself 
+   developers an create the custom headers,content negition
+
+#Remote Control=>
+
+
+HTTP Mehods=>(HTTP mmethods to represesent to different client of the action on the client the server,methods defines the intent of the interaction,this gives clear semetic meaing of each type of action and it is preety )
+I)GET:-It is used to get some kind of the data from the server to the client
+II)Post:-Post is used to create some kind of data into server
+III)PUT:-this is used to also update the data from the server the only condition is it should replace the entire fileds of that part of the row
+iv)PATCH:- its is use to update the data from the server 
+V)DELETE:- It is use to delete the content from the server 
+
+Idempotent VS Non-Idempotent:-
+
+Idempotent:- This HTTP methods can be called multiple times and we expect the same response multiple times (GET,PUT,DELETE)
+non-Idempotent:-  This HTTP method he used to change the data in db using server or we can see different kind of response on same request  (POST,)OPTION:this methods is used in CORS flow (Options methods is used to fetch the capabilities of the server ) by dafault browser follows same Origin Policy
+
+
+CORS-----------
+In cors there are two types of request flows 
+i)Simple Request flow:-
+    In simple request we should enable the cors in both the backend server and the frontend client 
+      Client:-Example.com server:- api.example.com 
+
+ii)Prefelight Request:-it has to do request before the actual request send 
+     I)The method is not GET,POSY or HEAD (eg.,PUT,DELETE)
+     II)The request includes non-simple heades (like Auuthorization,x-cutsom-Header)
+     III)The request has a content-Type other than application/x-www-form-urlencoded,multipart/form-data,or text plain 
+
+
+HTTP Status Codes:HTTTP request code are exists to communicate the result of the reponse in standardized way

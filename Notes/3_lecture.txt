@@ -1,0 +1,30 @@
+reverse Proxy:-
+        It is a server sits between client devices (like web browser) and backend web servers,intercepting
+        incoming requests and forwaring them to the appropriate serve 
+
+        -when user visit website or send an API request 
+        - The reverse proxy recives the request first at the network edge 
+        -The proxy inspect the request and decides which backend server or contsiner should handle it 
+        -The Backend server replies to the procy whic then hand the reponse back to the clinet 
+
+        Example:Ngnix,CloudFares
+
+
+How the request travel:-
+browser=>Ngnix=>Instance=>AWS/Firewall=>DNS
+
+Why we dont do everything on frontend Only?
+=>Like Conecting db and performing
+
+In frontend the browser is the only reason for get the frontend Js on the browser 
+and it runs the got Js in the browser so it mean it is runtime execution 
+but our backend should never stay like this where it will execute in runtime it should stay
+running everytime we cant run the backend at runtime in brower thats why we dont keep eveythig 
+on frontend 
+i)Security
+ii)You cannot call external API untill you have apropriate cors headers
+iii)Databases needs specially actions that browser actions 
+iv)If you connectt the database everytime when the browser so on this way 
+we can send multiple request to the databse which will break our drivers which connects to db
+v)Computing powers need to Backend 
+

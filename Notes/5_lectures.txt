@@ -1,0 +1,14 @@
+Routing:-
+It expresses the where of youre API.You will tell the server where to go
+Routing is basically mapping URL parameter to the server side logic 
+
+Types of Routers:-
+Kind of parameter:-
+
+Static Routes: They dont have any variable/parameter in api end point 
+Path parameter : This End point contains the dynamic variable/path paeameter in the end point.
+                 Use when the paramter is essential to identift the resource 
+Query parameter: This is a variable that comes after "?" OR Attached to the end of the URL  mark in the url. it is used to identify a specific resource. 
+                It is used to to Filter or sort results or provide additional info 
+                This are key value Pair
+Route 
